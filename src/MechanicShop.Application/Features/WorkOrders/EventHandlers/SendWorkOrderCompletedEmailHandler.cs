@@ -31,7 +31,7 @@ namespace MechanicShop.Application.Features.WorkOrders.EventHandlers
             }
 
             await notificationService.SendEmailAsync(workOrder.Vehicle?.Customer?.Email! , ct );
-            await notificationService.SendSmSAsync(workOrder.Vehicle?.Customer?.PhoneNumber!, ct);
+            await notificationService.SendSmsAsync(workOrder.Vehicle?.Customer?.PhoneNumber!, ct);
         }
     }
 }

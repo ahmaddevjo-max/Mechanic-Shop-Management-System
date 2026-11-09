@@ -1,5 +1,7 @@
 ﻿
 
+using System.ComponentModel.DataAnnotations.Schema;
+
 namespace MechanicShop.Domain.Common
 {
     public abstract class Entity
@@ -9,6 +11,8 @@ namespace MechanicShop.Domain.Common
 
         private readonly List<DomainEvent> _domainEvents = [];
 
+        [NotMapped]
+        public IReadOnlyCollection<DomainEvent> DomainEvents => _domainEvents.AsReadOnly();
         protected Entity() 
         { }
 
