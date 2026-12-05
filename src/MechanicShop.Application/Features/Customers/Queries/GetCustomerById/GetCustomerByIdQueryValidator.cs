@@ -3,7 +3,7 @@ namespace MechanicShop.Application.Features.Customers.Queries.GetCustomerById
 {
     public class GetCustomerByIdQueryValidator : AbstractValidator<GetCustomerByIdQuery>
     {
-        GetCustomerByIdQueryValidator()
+       public  GetCustomerByIdQueryValidator()
         {
             RuleFor(request => request.CustomerId)
                               .NotEmpty()

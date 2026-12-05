@@ -4,7 +4,7 @@ namespace MechanicShop.Application.Features.RepairTasks.Commands.CreateRepairTas
 {
     public class CreateRepairTaskCommandValidator : AbstractValidator<CreateRepairTaskCommand> 
     {
-        CreateRepairTaskCommandValidator() 
+       public CreateRepairTaskCommandValidator() 
         {
             RuleFor(x => x.Name)
            .NotEmpty().WithMessage("Name is required.")

@@ -39,7 +39,7 @@ else
 
 app.UseCoreMiddlewares(builder.Configuration);
 app.MapControllers();
-app.UseAntiforgery();
+//app.UseAntiforgery();
 app.MapHub<WorkOrderHub>("/hubs/workorders");
 
 

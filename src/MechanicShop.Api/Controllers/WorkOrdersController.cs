@@ -128,7 +128,7 @@ namespace MechanicShop.Api.Controllers
 
 
 
-        [HttpPut("{workorderId: guid}/relocation")]
+        [HttpPut("{workorderId:guid}/relocation")]
         [Authorize(Policy = "ManagerOnly")]
         [ProducesResponseType(StatusCodes.Status204NoContent)]
         [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status404NotFound)]
@@ -169,7 +169,7 @@ namespace MechanicShop.Api.Controllers
             return result.Match(_ =>NoContent() , Problem);
         }
 
-        [HttpPut("")]
+      
         [HttpPut("{workOrderId:guid}/state")]
         [Authorize(Roles = $"{nameof(Role.Manager)},{nameof(Role.Labor)}", Policy = "SelfScopedWorkOrderAccess")]
         [ProducesResponseType(StatusCodes.Status204NoContent)]
